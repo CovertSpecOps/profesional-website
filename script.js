@@ -63,11 +63,12 @@ window.addEventListener('scroll', () => {
 
 // Terminal typing animation
 const terminalLines = [
-    { element: '.terminal-line:nth-child(1) .command', text: 'nmap -sS target.com', delay: 1000 },
-    { element: '.terminal-line:nth-child(2) .output', text: 'Starting Nmap scan...', delay: 2000 },
-    { element: '.terminal-line:nth-child(3) .output', text: '22/tcp   open  ssh', delay: 3000 },
-    { element: '.terminal-line:nth-child(4) .output', text: '80/tcp   open  http', delay: 3500 },
-    { element: '.terminal-line:nth-child(5) .output', text: '443/tcp  open  https', delay: 4000 }
+    { element: '.terminal-line:nth-child(1) .command', text: 'kubectl get secrets -A', delay: 1000 },
+    { element: '.terminal-line:nth-child(2) .output', text: 'NAMESPACE     NAME                  TYPE', delay: 2000 },
+    { element: '.terminal-line:nth-child(3) .output', text: 'default       db-credentials        Opaque', delay: 2500 },
+    { element: '.terminal-line:nth-child(4) .output', text: 'kube-system   cloud-provider-key    Opaque', delay: 3000 },
+    { element: '.terminal-line:nth-child(5) .command', text: 'promptguard --analyze', delay: 4000 },
+    { element: '.terminal-line:nth-child(6) .output', text: '[+] Scanning for prompt injection...', delay: 5000 }
 ];
 
 function typeText(element, text, speed = 50) {
@@ -108,7 +109,7 @@ if (heroSection) {
 
 // Animate elements on scroll
 const animateOnScroll = () => {
-    const elements = document.querySelectorAll('.experience-card, .skill-category, .contact-link');
+    const elements = document.querySelectorAll('.experience-card, .skill-category, .contact-link, .project-card, .activity-card');
     
     elements.forEach(element => {
         const elementTop = element.getBoundingClientRect().top;
@@ -123,7 +124,7 @@ const animateOnScroll = () => {
 
 // Set initial state for animated elements
 document.addEventListener('DOMContentLoaded', () => {
-    const elements = document.querySelectorAll('.experience-card, .skill-category, .contact-link');
+    const elements = document.querySelectorAll('.experience-card, .skill-category, .contact-link, .project-card, .activity-card');
     elements.forEach(element => {
         element.style.opacity = '0';
         element.style.transform = 'translateY(30px)';

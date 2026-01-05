@@ -3,26 +3,86 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aaron Salazar - Offensive Security Engineer</title>
+    <title>Aaron Salazar | Offensive Security Engineer & AI Security Researcher</title>
+    <meta name="description" content="Aaron Salazar - Cybersecurity professional with 6+ years of experience in offensive security, penetration testing, cloud security, DevSecOps, and AI-driven attack simulations. Based in Costa Rica.">
+    <meta name="keywords" content="offensive security, penetration testing, ethical hacker, cloud security, DevSecOps, AI security, red team, cybersecurity, AWS, GCP, Azure, Kubernetes">
+    <meta name="author" content="Aaron Salazar">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://aaronsalazar.dev">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://aaronsalazar.dev">
+    <meta property="og:title" content="Aaron Salazar | Offensive Security Engineer & AI Security Researcher">
+    <meta property="og:description" content="Cybersecurity professional with 6+ years of experience in offensive security, penetration testing, cloud security, and AI-driven attack simulations.">
+    <meta property="og:image" content="https://aaronsalazar.dev/images/profile.jpeg">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://aaronsalazar.dev">
+    <meta name="twitter:title" content="Aaron Salazar | Offensive Security Engineer & AI Security Researcher">
+    <meta name="twitter:description" content="Cybersecurity professional with 6+ years of experience in offensive security, penetration testing, cloud security, and AI-driven attack simulations.">
+    <meta name="twitter:image" content="https://aaronsalazar.dev/images/profile.jpeg">
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    
     <link rel="stylesheet" href="styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Aaron Salazar",
+        "jobTitle": "Offensive Security Engineer",
+        "description": "Cybersecurity professional with 6+ years of experience across offensive security, cloud security, and DevSecOps.",
+        "url": "https://aaronsalazar.dev",
+        "image": "https://aaronsalazar.dev/images/profile.jpeg",
+        "email": "aaronsalazar157@gmail.com",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Heredia",
+            "addressCountry": "Costa Rica"
+        },
+        "sameAs": [
+            "https://linkedin.com/in/aaronsalazarmora",
+            "https://github.com/CovertSpecOps"
+        ],
+        "knowsAbout": [
+            "Penetration Testing",
+            "Cloud Security",
+            "DevSecOps",
+            "AI Security",
+            "Red Team Operations",
+            "Kubernetes Security"
+        ]
+    }
+    </script>
 </head>
 <body>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
     <!-- Navigation -->
-    <nav class="navbar">
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
         <div class="nav-container">
             <div class="nav-logo">
-                <a href="#home">Aaron Salazar</a>
+                <a href="#home" aria-label="Aaron Salazar - Home">Aaron Salazar</a>
             </div>
-            <div class="nav-menu" id="nav-menu">
-                <a href="#home" class="nav-link">Home</a>
-                <a href="#about" class="nav-link">About</a>
-                <a href="#experience" class="nav-link">Experience</a>
-                <a href="#skills" class="nav-link">Skills</a>
-                <a href="#contact" class="nav-link">Contact</a>
+            <div class="nav-menu" id="nav-menu" role="menubar">
+                <a href="#home" class="nav-link" role="menuitem">Home</a>
+                <a href="#about" class="nav-link" role="menuitem">About</a>
+                <a href="#experience" class="nav-link" role="menuitem">Experience</a>
+                <a href="#skills" class="nav-link" role="menuitem">Skills</a>
+                <a href="#projects" class="nav-link" role="menuitem">Projects</a>
+                <a href="#contact" class="nav-link" role="menuitem">Contact</a>
             </div>
-            <div class="nav-toggle" id="nav-toggle">
+            <div class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" role="button" tabindex="0">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
@@ -40,10 +100,11 @@
                 <h1 class="hero-title">
                     Hi, I'm <span class="highlight">Aaron Salazar</span>
                 </h1>
-                <h2 class="hero-subtitle">Offensive Security Engineer & Ethical Hacker</h2>
+                <h2 class="hero-subtitle">Offensive Security Engineer | DevSecOps | AI Security Researcher</h2>
                 <p class="hero-description">
-                    6+ years of cybersecurity expertise in offensive security, penetration testing, 
-                    cloud security, and AI-driven attack simulations. Based in Costa Rica.
+                    Cybersecurity professional with 6+ years of experience across offensive security, 
+                    cloud security, and DevSecOps. Strong expertise in analyzing vulnerabilities, 
+                    threat behavior, and security controls. Based in Costa Rica.
                 </p>
                 <div class="hero-buttons">
                     <a href="#contact" class="btn btn-primary">Get In Touch</a>
@@ -63,19 +124,23 @@
                     <div class="terminal-body">
                         <div class="terminal-line">
                             <span class="prompt">aaron@security:~$</span>
-                            <span class="command">nmap -sS target.com</span>
+                            <span class="command">kubectl get secrets -A</span>
                         </div>
                         <div class="terminal-line">
-                            <span class="output">Starting Nmap scan...</span>
+                            <span class="output">NAMESPACE     NAME                  TYPE</span>
                         </div>
                         <div class="terminal-line">
-                            <span class="output">22/tcp   open  ssh</span>
+                            <span class="output">default       db-credentials        Opaque</span>
                         </div>
                         <div class="terminal-line">
-                            <span class="output">80/tcp   open  http</span>
+                            <span class="output">kube-system   cloud-provider-key    Opaque</span>
                         </div>
                         <div class="terminal-line">
-                            <span class="output">443/tcp  open  https</span>
+                            <span class="prompt">aaron@security:~$</span>
+                            <span class="command">promptguard --analyze</span>
+                        </div>
+                        <div class="terminal-line">
+                            <span class="output">[+] Scanning for prompt injection...</span>
                         </div>
                         <div class="terminal-line">
                             <span class="prompt">aaron@security:~$</span>
@@ -88,22 +153,28 @@
     </section>
 
     <!-- About Section -->
-    <section id="about" class="about">
+    <section id="about" class="about" aria-labelledby="about-title">
         <div class="container">
-            <h2 class="section-title">About Me</h2>
+            <h2 class="section-title" id="about-title">About Me</h2>
             <div class="about-content">
                 <div class="about-text">
                     <p>
-                    I'm a cybersecurity professional with over 6 years of experience, specializing in 
-                    offensive security, penetration testing, and cloud security. My expertise spans 
-                    networks, cloud environments (AWS, GCP, Azure), Kubernetes, and enterprise applications.
-                </p>
-                <p>
-                    I have a strong background in IAM, PAM, and automation, with proven ability to 
-                    identify and mitigate vulnerabilities. Currently exploring AI-driven attack 
-                    simulations and leveraging AI for enhanced offensive security techniques.
-                </p>
-                <div class="stats">
+                        I'm a cybersecurity professional with 6+ years of experience across offensive security, 
+                        cloud security, and DevSecOps. I have strong expertise in analyzing vulnerabilities, 
+                        threat behavior, and security controls across networks, applications, cloud platforms, 
+                        and containerized environments.
+                    </p>
+                    <p>
+                        Experienced in evaluating technical accuracy, simplifying complex cybersecurity concepts, 
+                        and providing clear, actionable feedback. My background includes penetration testing, 
+                        Red Team operations, IAM/PAM, security automation, and secure CI/CD practices.
+                    </p>
+                    <p>
+                        Highly analytical, detail-oriented, and comfortable working independently on 
+                        research-driven and AI-focused initiatives. Currently applying AI-assisted techniques 
+                        to simulate attacker behavior and evaluate detection gaps.
+                    </p>
+                    <div class="stats">
                         <div class="stat">
                             <h3>6+</h3>
                             <p>Years Experience</p>
@@ -115,9 +186,9 @@
     </section>
 
     <!-- Experience Section -->
-    <section id="experience" class="experience">
+    <section id="experience" class="experience" aria-labelledby="experience-title">
         <div class="container">
-            <h2 class="section-title">Professional Experience</h2>
+            <h2 class="section-title" id="experience-title">Professional Experience</h2>
             <div class="experience-timeline">
                 <div class="experience-item">
                     <div class="experience-date">Sep 2024 - Present</div>
@@ -125,11 +196,13 @@
                         <h3>Offensive Security Engineer</h3>
                         <div class="experience-company">Current Role</div>
                         <ul>
-                            <li>Conducting penetration testing on networks, cloud environments (AWS, GCP, Azure), and Kubernetes</li>
-                            <li>Developing automated security testing solutions to improve efficiency and coverage</li>
-                            <li>Performing Red Team exercises with AI-driven attack simulations and evasion techniques</li>
-                            <li>Researching AI-based offensive security techniques for enhanced attack simulations</li>
-                            <li>Collaborating with Blue Teams to improve detection and response capabilities</li>
+                            <li>Conduct penetration testing and adversary simulations across enterprise networks, cloud environments (AWS, GCP, Azure), and Kubernetes clusters</li>
+                            <li>Analyze vulnerabilities, misconfigurations, and attack paths to assess real-world risk and security impact</li>
+                            <li>Evaluate the effectiveness of security controls and provide clear, structured remediation guidance</li>
+                            <li>Design and maintain automated security testing workflows integrated into DevSecOps pipelines</li>
+                            <li>Research emerging attack techniques and document findings with focus on accuracy, clarity, and reusability</li>
+                            <li>Collaborate with Blue Teams to validate detections and improve response logic</li>
+                            <li>Apply AI-assisted techniques to simulate attacker behavior and evaluate detection gaps</li>
                         </ul>
                     </div>
                 </div>
@@ -139,10 +212,12 @@
                         <h3>Security Operations Analyst</h3>
                         <div class="experience-company">Equifax</div>
                         <ul>
-                            <li>Managed and secured CyberArk PAM and EPM solutions for privileged access control</li>
-                            <li>Conducted vulnerability assessments and applied security patches to mitigate risks</li>
-                            <li>Developed automation strategies for vulnerability management and security operations</li>
-                            <li>Provided technical guidance on cybersecurity protocols and best practices</li>
+                            <li>Performed security analysis, vulnerability assessments, and risk evaluation across enterprise systems</li>
+                            <li>Managed and secured privileged access using CyberArk PAM and EPM solutions</li>
+                            <li>Developed automation scripts to improve vulnerability management, reporting accuracy, and operational efficiency</li>
+                            <li>Participated in secure SDLC and DevSecOps initiatives by validating security controls and configurations</li>
+                            <li>Translated complex security findings into clear, actionable insights for technical and non-technical stakeholders</li>
+                            <li>Supported continuous improvement of security processes and internal documentation</li>
                         </ul>
                     </div>
                 </div>
@@ -152,10 +227,11 @@
                         <h3>TAC Engineer</h3>
                         <div class="experience-company">CyberArk</div>
                         <ul>
-                            <li>Provided first-line technical support for CyberArk security solutions</li>
-                            <li>Investigated security incidents, analyzed logs, and identified root causes</li>
-                            <li>Configured and troubleshot authentication mechanisms (LDAP, SAML, Radius, PKI)</li>
-                            <li>Managed and optimized Privileged Session Manager (RDP, SSH, HTML5)</li>
+                            <li>Provided technical support and deep-dive analysis for CyberArk security platforms</li>
+                            <li>Investigated authentication, access control, and session management issues across enterprise environments</li>
+                            <li>Analyzed logs and system behavior to identify root causes and security risks</li>
+                            <li>Clearly explained complex security concepts and configurations to customers</li>
+                            <li>Mentored junior engineers and contributed to internal knowledge bases and documentation</li>
                         </ul>
                     </div>
                 </div>
@@ -164,52 +240,81 @@
     </section>
 
     <!-- Skills Section -->
-    <section id="skills" class="skills">
+    <section id="skills" class="skills" aria-labelledby="skills-title">
         <div class="container">
-            <h2 class="section-title">Technical Skills</h2>
+            <h2 class="section-title" id="skills-title">Technical Skills</h2>
             <div class="skills-grid">
                 <div class="skill-category">
-                    <h3>Penetration Testing</h3>
+                    <h3><i class="fas fa-crosshairs"></i> Cybersecurity Analysis</h3>
                     <div class="skill-tags">
-                        <span class="skill-tag">Networks</span>
-                        <span class="skill-tag">Web Applications</span>
-                        <span class="skill-tag">Cloud Security</span>
-                        <span class="skill-tag">Containers</span>
-                        <span class="skill-tag">Kubernetes</span>
-                        <span class="skill-tag">Red Teaming</span>
+                        <span class="skill-tag">Threat Modeling</span>
+                        <span class="skill-tag">Risk Assessment</span>
+                        <span class="skill-tag">Security Controls</span>
+                        <span class="skill-tag">Attack Path Analysis</span>
                     </div>
                 </div>
                 <div class="skill-category">
-                    <h3>Cloud Platforms</h3>
+                    <h3><i class="fas fa-bug"></i> Vulnerability Assessment</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Penetration Testing</span>
+                        <span class="skill-tag">Exploitation</span>
+                        <span class="skill-tag">Red Teaming</span>
+                        <span class="skill-tag">Adversary Simulation</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-network-wired"></i> Network & Web Security</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Network Pentesting</span>
+                        <span class="skill-tag">Web Applications</span>
+                        <span class="skill-tag">API Security</span>
+                        <span class="skill-tag">OWASP Top 10</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-cloud"></i> Cloud & Kubernetes</h3>
                     <div class="skill-tags">
                         <span class="skill-tag">AWS</span>
                         <span class="skill-tag">GCP</span>
                         <span class="skill-tag">Azure</span>
                         <span class="skill-tag">Kubernetes (K8s)</span>
-                        <span class="skill-tag">Infrastructure Hardening</span>
-                        <span class="skill-tag">Cloud Security</span>
+                        <span class="skill-tag">Container Security</span>
                     </div>
                 </div>
                 <div class="skill-category">
-                    <h3>Scripting & Automation</h3>
+                    <h3><i class="fas fa-robot"></i> AI-assisted Security</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">AI Attack Simulations</span>
+                        <span class="skill-tag">LLM Security</span>
+                        <span class="skill-tag">Prompt Injection</span>
+                        <span class="skill-tag">Model Evaluation</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-cogs"></i> DevSecOps</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Secure CI/CD</span>
+                        <span class="skill-tag">SAST/DAST</span>
+                        <span class="skill-tag">Pipeline Security</span>
+                        <span class="skill-tag">Infrastructure as Code</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Security Automation</h3>
                     <div class="skill-tags">
                         <span class="skill-tag">Python</span>
                         <span class="skill-tag">PowerShell</span>
                         <span class="skill-tag">Bash</span>
-                        <span class="skill-tag">Automation</span>
-                        <span class="skill-tag">Security Testing</span>
-                        <span class="skill-tag">Vulnerability Management</span>
+                        <span class="skill-tag">Scripting</span>
                     </div>
                 </div>
                 <div class="skill-category">
-                    <h3>Security Solutions</h3>
+                    <h3><i class="fas fa-key"></i> IAM / PAM</h3>
                     <div class="skill-tags">
                         <span class="skill-tag">CyberArk PAM</span>
                         <span class="skill-tag">SailPoint</span>
-                        <span class="skill-tag">IAM</span>
-                        <span class="skill-tag">Threat Intelligence</span>
-                        <span class="skill-tag">AI Attack Simulations</span>
-                        <span class="skill-tag">Security Research</span>
+                        <span class="skill-tag">Privileged Access</span>
+                        <span class="skill-tag">Identity Security</span>
                     </div>
                 </div>
             </div>
@@ -219,38 +324,153 @@
                 <h3 class="certifications-title">Certifications</h3>
                 <div class="certifications-grid">
                     <div class="cert-item">
-                        <i class="fas fa-certificate"></i>
+                        <i class="fas fa-user-secret" aria-hidden="true"></i>
+                        <span>Ethical Hacker - Cisco</span>
+                    </div>
+                    <div class="cert-item">
+                        <i class="fas fa-certificate" aria-hidden="true"></i>
                         <span>eJPT - INE</span>
                     </div>
                     <div class="cert-item">
-                        <i class="fab fa-google"></i>
-                        <span>Google Cloud Associate Engineer</span>
+                        <i class="fas fa-bug" aria-hidden="true"></i>
+                        <span>Junior Penetration Tester - RangeForce</span>
                     </div>
                     <div class="cert-item">
-                        <i class="fas fa-shield-alt"></i>
+                        <i class="fab fa-google" aria-hidden="true"></i>
+                        <span>Google Cloud Associate Engineer - Elev8</span>
+                    </div>
+                    <div class="cert-item">
+                        <i class="fas fa-shield-alt" aria-hidden="true"></i>
                         <span>CyberArk Certified Trustee</span>
                     </div>
                     <div class="cert-item">
-                        <i class="fas fa-bug"></i>
-                        <span>Junior Penetration Tester - Rangeforce</span>
-                    </div>
-                    <div class="cert-item">
-                        <i class="fab fa-python"></i>
+                        <i class="fab fa-python" aria-hidden="true"></i>
                         <span>Python Essentials - Cisco</span>
                     </div>
                     <div class="cert-item">
-                        <i class="fas fa-network-wired"></i>
-                        <span>Certified Networking Professional</span>
+                        <i class="fas fa-network-wired" aria-hidden="true"></i>
+                        <span>Certified Networking Professional - Csscorp</span>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
+    <!-- Projects Section -->
+    <section id="projects" class="projects" aria-labelledby="projects-title">
         <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
+            <h2 class="section-title" id="projects-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-shield-virus" aria-hidden="true"></i>
+                    </div>
+                    <h3 class="project-title">PhishNet Defender</h3>
+                    <p class="project-description">
+                        AI-powered cybersecurity tool that detects phishing URLs and malicious email content 
+                        using machine learning. Features URL analysis, email content scanning, and real-time API.
+                    </p>
+                    <div class="project-features">
+                        <span class="feature-tag"><i class="fas fa-link"></i> URL Analysis</span>
+                        <span class="feature-tag"><i class="fas fa-envelope"></i> Email Scanning</span>
+                        <span class="feature-tag"><i class="fas fa-bolt"></i> Real-time API</span>
+                    </div>
+                    <div class="tech-stack">
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">FastAPI</span>
+                        <span class="tech-badge">TensorFlow</span>
+                        <span class="tech-badge">Scikit-learn</span>
+                        <span class="tech-badge">Docker</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/CovertSpecOps/Phisnet-Defender" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="View PhishNet Defender on GitHub">
+                            <i class="fab fa-github" aria-hidden="true"></i>
+                            <span>View on GitHub</span>
+                        </a>
+                    </div>
+                </article>
+                
+                <article class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-robot" aria-hidden="true"></i>
+                    </div>
+                    <h3 class="project-title">PromptGuard</h3>
+                    <p class="project-description">
+                        Lightweight middleware to detect and block prompt injection, jailbreaks, and data 
+                        exfiltration attempts in LLM-powered applications. Features hybrid detection with 
+                        semantic rules and ML scoring.
+                    </p>
+                    <div class="project-features">
+                        <span class="feature-tag"><i class="fas fa-fire-alt"></i> Prompt Injection</span>
+                        <span class="feature-tag"><i class="fas fa-brain"></i> Hybrid Detection</span>
+                        <span class="feature-tag"><i class="fas fa-cog"></i> Policy-driven</span>
+                    </div>
+                    <div class="tech-stack">
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">FastAPI</span>
+                        <span class="tech-badge">Starlette</span>
+                        <span class="tech-badge">YAML</span>
+                        <span class="tech-badge">ML</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/CovertSpecOps/PromptGuard" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="View PromptGuard on GitHub">
+                            <i class="fab fa-github" aria-hidden="true"></i>
+                            <span>View on GitHub</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Security Activities Section -->
+    <section id="activities" class="activities" aria-labelledby="activities-title">
+        <div class="container">
+            <h2 class="section-title" id="activities-title">Security Activities & Learning</h2>
+            <div class="activities-grid">
+                <div class="activity-card">
+                    <div class="activity-icon">
+                        <i class="fas fa-flag" aria-hidden="true"></i>
+                    </div>
+                    <h3>Capture The Flag</h3>
+                    <p>Regular participation in offensive and defensive cybersecurity challenges to sharpen skills.</p>
+                </div>
+                <div class="activity-card">
+                    <div class="activity-icon">
+                        <i class="fas fa-search" aria-hidden="true"></i>
+                    </div>
+                    <h3>Security Research</h3>
+                    <p>Active research on OWASP Top 10, MITRE ATT&CK framework, and emerging threat landscapes.</p>
+                </div>
+                <div class="activity-card">
+                    <div class="activity-icon">
+                        <i class="fas fa-users" aria-hidden="true"></i>
+                    </div>
+                    <h3>Pentest Shadowing</h3>
+                    <p>Weekly collaboration and review sessions with senior penetration testers for continuous growth.</p>
+                </div>
+                <div class="activity-card">
+                    <div class="activity-icon">
+                        <i class="fas fa-brain" aria-hidden="true"></i>
+                    </div>
+                    <h3>AI & Cybersecurity</h3>
+                    <p>Ongoing exploration of AI-driven security testing, attack simulation, and model evaluation.</p>
+                </div>
+                <div class="activity-card">
+                    <div class="activity-icon">
+                        <i class="fas fa-chalkboard-teacher" aria-hidden="true"></i>
+                    </div>
+                    <h3>Conferences & Training</h3>
+                    <p>Regular participation in cybersecurity conferences and technical workshops worldwide.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+        <div class="container">
+            <h2 class="section-title" id="contact-title">Get In Touch</h2>
             <div class="contact-content">
                 <p class="contact-description">
                     Interested in collaborating on security research, discussing AI security, 
@@ -285,9 +505,30 @@
     </section>
 
     <!-- Footer -->
-    <footer class="footer">
+    <footer class="footer" role="contentinfo">
         <div class="container">
-            <p>&copy; 2024 Aaron Salazar. All rights reserved.</p>
+            <div class="footer-content">
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="mailto:aaronsalazar157@gmail.com" aria-label="Email Aaron Salazar">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/aaronsalazarmora" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
+                        <i class="fab fa-linkedin" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://github.com/CovertSpecOps" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">
+                        <i class="fab fa-github" aria-hidden="true"></i>
+                    </a>
+                </div>
+                <p class="footer-copyright">&copy; 2025 Aaron Salazar. All rights reserved.</p>
+            </div>
         </div>
     </footer>
 
