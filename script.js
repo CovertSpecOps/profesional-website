@@ -1,14 +1,19 @@
+// Respect the user's reduced-motion preference
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
 // Mobile Navigation Toggle
 const navToggle = document.getElementById('nav-toggle');
 const navMenu = document.getElementById('nav-menu');
 
-navToggle.addEventListener('click', () => {
+function toggleMenu() {
     navMenu.classList.toggle('active');
+    const isOpen = navMenu.classList.contains('active');
+    navToggle.setAttribute('aria-expanded', String(isOpen));
     
     // Animate hamburger menu
     const bars = navToggle.querySelectorAll('.bar');
     bars.forEach((bar, index) => {
-        if (navMenu.classList.contains('active')) {
+        if (isOpen) {
             if (index === 0) bar.style.transform = 'rotate(45deg) translate(5px, 5px)';
             if (index === 1) bar.style.opacity = '0';
             if (index === 2) bar.style.transform = 'rotate(-45deg) translate(7px, -6px)';
@@ -17,6 +22,14 @@ navToggle.addEventListener('click', () => {
             bar.style.opacity = '1';
         }
     });
+}
+
+navToggle.addEventListener('click', toggleMenu);
+navToggle.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        toggleMenu();
+    }
 });
 
 // Close mobile menu when clicking on a link
@@ -24,6 +37,7 @@ const navLinks = document.querySelectorAll('.nav-link');
 navLinks.forEach(link => {
     link.addEventListener('click', () => {
         navMenu.classList.remove('active');
+        navToggle.setAttribute('aria-expanded', 'false');
         const bars = navToggle.querySelectorAll('.bar');
         bars.forEach(bar => {
             bar.style.transform = 'none';
@@ -43,7 +57,7 @@ navLinks.forEach(link => {
             const offsetTop = targetSection.offsetTop - 70; // Account for fixed navbar
             window.scrollTo({
                 top: offsetTop,
-                behavior: 'smooth'
+                behavior: reduceMotion ? 'auto' : 'smooth'
             });
         }
     });
@@ -59,7 +73,7 @@ window.addEventListener('scroll', () => {
     } else {
         navbar.style.background = 'rgba(10, 10, 10, 0.95)';
     }
-});
+}, { passive: true });
 
 // Terminal typing animation
 const terminalLines = [
@@ -103,13 +117,13 @@ const observer = new IntersectionObserver((entries) => {
 }, { threshold: 0.5 });
 
 const heroSection = document.querySelector('.hero');
-if (heroSection) {
+if (heroSection && !reduceMotion) {
     observer.observe(heroSection);
 }
 
 // Animate elements on scroll
 const animateOnScroll = () => {
-    const elements = document.querySelectorAll('.experience-card, .skill-category, .contact-link, .project-card, .activity-card');
+    const elements = document.querySelectorAll('.experience-item, .skill-category, .contact-link, .project-card, .activity-card');
     
     elements.forEach(element => {
         const elementTop = element.getBoundingClientRect().top;
@@ -124,15 +138,20 @@ const animateOnScroll = () => {
 
 // Set initial state for animated elements
 document.addEventListener('DOMContentLoaded', () => {
-    const elements = document.querySelectorAll('.experience-card, .skill-category, .contact-link, .project-card, .activity-card');
+    if (reduceMotion) return;
+    const elements = document.querySelectorAll('.experience-item, .skill-category, .contact-link, .project-card, .activity-card');
     elements.forEach(element => {
         element.style.opacity = '0';
         element.style.transform = 'translateY(30px)';
         element.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
     });
+    // Reveal anything already in view on load
+    animateOnScroll();
 });
 
-window.addEventListener('scroll', animateOnScroll);
+if (!reduceMotion) {
+    window.addEventListener('scroll', animateOnScroll, { passive: true });
+}
 
 // Add active state to navigation links based on scroll position
 const sections = document.querySelectorAll('section[id]');
@@ -153,7 +172,7 @@ const highlightNavLink = () => {
     });
 };
 
-window.addEventListener('scroll', highlightNavLink);
+window.addEventListener('scroll', highlightNavLink, { passive: true });
 
 // Add CSS for active nav link
 const style = document.createElement('style');
@@ -223,7 +242,9 @@ particleStyle.textContent = `
 document.head.appendChild(particleStyle);
 
 // Initialize particles on load
-document.addEventListener('DOMContentLoaded', createParticles);
+if (!reduceMotion) {
+    document.addEventListener('DOMContentLoaded', createParticles);
+}
 
 // Add glitch effect to hero title on hover
 const heroTitle = document.querySelector('.hero-title');
