@@ -8,21 +8,23 @@
     <meta name="keywords" content="offensive security, penetration testing, ethical hacker, cloud security, DevSecOps, AI security, red team, cybersecurity, AWS, GCP, Azure, Kubernetes">
     <meta name="author" content="Aaron Salazar">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://aaronsalazar.dev">
+    <meta name="theme-color" content="#0a0a0a">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛡️</text></svg>">
+    <link rel="canonical" href="https://covertspecops.github.io/profesional-website/">
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://aaronsalazar.dev">
+    <meta property="og:url" content="https://covertspecops.github.io/profesional-website/">
     <meta property="og:title" content="Aaron Salazar | Offensive Security Engineer & AI Security Researcher">
     <meta property="og:description" content="Cybersecurity professional with 6+ years of experience in offensive security, penetration testing, cloud security, and AI-driven attack simulations.">
-    <meta property="og:image" content="https://aaronsalazar.dev/images/profile.jpeg">
+    <meta property="og:image" content="https://covertspecops.github.io/profesional-website/images/profile.jpeg">
     
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:url" content="https://aaronsalazar.dev">
+    <meta name="twitter:url" content="https://covertspecops.github.io/profesional-website/">
     <meta name="twitter:title" content="Aaron Salazar | Offensive Security Engineer & AI Security Researcher">
     <meta name="twitter:description" content="Cybersecurity professional with 6+ years of experience in offensive security, penetration testing, cloud security, and AI-driven attack simulations.">
-    <meta name="twitter:image" content="https://aaronsalazar.dev/images/profile.jpeg">
+    <meta name="twitter:image" content="https://covertspecops.github.io/profesional-website/images/profile.jpeg">
     
     <!-- Preconnect for performance -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -41,8 +43,8 @@
         "name": "Aaron Salazar",
         "jobTitle": "Offensive Security Engineer",
         "description": "Cybersecurity professional with 6+ years of experience across offensive security, cloud security, and DevSecOps.",
-        "url": "https://aaronsalazar.dev",
-        "image": "https://aaronsalazar.dev/images/profile.jpeg",
+        "url": "https://covertspecops.github.io/profesional-website/",
+        "image": "https://covertspecops.github.io/profesional-website/images/profile.jpeg",
         "email": "aaronsalazar157@gmail.com",
         "address": {
             "@type": "PostalAddress",
@@ -50,7 +52,7 @@
             "addressCountry": "Costa Rica"
         },
         "sameAs": [
-            "https://linkedin.com/in/aaronsalazarmora",
+            "https://www.linkedin.com/in/aaronsalazarmora/",
             "https://github.com/CovertSpecOps"
         ],
         "knowsAbout": [
@@ -74,15 +76,15 @@
             <div class="nav-logo">
                 <a href="#home" aria-label="Aaron Salazar - Home">Aaron Salazar</a>
             </div>
-            <div class="nav-menu" id="nav-menu" role="menubar">
-                <a href="#home" class="nav-link" role="menuitem">Home</a>
-                <a href="#about" class="nav-link" role="menuitem">About</a>
-                <a href="#experience" class="nav-link" role="menuitem">Experience</a>
-                <a href="#skills" class="nav-link" role="menuitem">Skills</a>
-                <a href="#projects" class="nav-link" role="menuitem">Projects</a>
-                <a href="#contact" class="nav-link" role="menuitem">Contact</a>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
             </div>
-            <div class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" role="button" tabindex="0">
+            <div class="nav-toggle" id="nav-toggle" aria-controls="nav-menu" aria-label="Toggle navigation menu" aria-expanded="false" role="button" tabindex="0">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
@@ -90,21 +92,23 @@
         </div>
     </nav>
 
+    <main id="main-content">
+
     <!-- Hero Section -->
     <section id="home" class="hero">
         <div class="hero-container">
             <div class="hero-content">
                 <div class="profile-image-container">
-                    <img src="images/profile.jpeg" alt="Aaron Salazar" class="profile-image">
+                    <img src="images/profile.jpeg" alt="Portrait of Aaron Salazar" class="profile-image" width="200" height="200" fetchpriority="high">
                 </div>
                 <h1 class="hero-title">
                     Hi, I'm <span class="highlight">Aaron Salazar</span>
                 </h1>
-                <h2 class="hero-subtitle">Offensive Security Engineer | DevSecOps | AI Security Researcher</h2>
+                <h2 class="hero-subtitle">Offensive Security Engineer | Vulnerability Management | AI Security Researcher</h2>
                 <p class="hero-description">
                     Cybersecurity professional with 6+ years of experience across offensive security, 
-                    cloud security, and DevSecOps. Strong expertise in analyzing vulnerabilities, 
-                    threat behavior, and security controls. Based in Costa Rica.
+                    cloud security, and DevSecOps. Strong expertise in validating which vulnerabilities 
+                    are actually exploitable and urgent, not just high severity. Based in Costa Rica.
                 </p>
                 <div class="hero-buttons">
                     <a href="#contact" class="btn btn-primary">Get In Touch</a>
@@ -112,7 +116,7 @@
                 </div>
             </div>
             <div class="hero-image">
-                <div class="terminal-window">
+                <div class="terminal-window" aria-hidden="true">
                     <div class="terminal-header">
                         <div class="terminal-buttons">
                             <span class="btn-red"></span>
@@ -263,6 +267,16 @@
                     </div>
                 </div>
                 <div class="skill-category">
+                    <h3><i class="fas fa-binoculars"></i> Vulnerability & Exposure Management</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Attack Surface Management (EASM)</span>
+                        <span class="skill-tag">Risk-based Prioritization</span>
+                        <span class="skill-tag">Exploitability Validation</span>
+                        <span class="skill-tag">Remediation Retesting</span>
+                        <span class="skill-tag">Bug Bounty Triage</span>
+                    </div>
+                </div>
+                <div class="skill-category">
                     <h3><i class="fas fa-network-wired"></i> Network & Web Security</h3>
                     <div class="skill-tags">
                         <span class="skill-tag">Network Pentesting</span>
@@ -288,6 +302,7 @@
                         <span class="skill-tag">LLM Security</span>
                         <span class="skill-tag">Prompt Injection</span>
                         <span class="skill-tag">Model Evaluation</span>
+                        <span class="skill-tag">AI Agent Security</span>
                     </div>
                 </div>
                 <div class="skill-category">
@@ -323,6 +338,10 @@
             <div class="certifications-section">
                 <h3 class="certifications-title">Certifications</h3>
                 <div class="certifications-grid">
+                    <div class="cert-item">
+                        <i class="fas fa-robot" aria-hidden="true"></i>
+                        <span>LLM Red Teaming - OffSec</span>
+                    </div>
                     <div class="cert-item">
                         <i class="fas fa-user-secret" aria-hidden="true"></i>
                         <span>Ethical Hacker - Cisco</span>
@@ -478,31 +497,33 @@
                 </p>
                 <div class="contact-info">
                     <div class="contact-item">
-                        <i class="fas fa-map-marker-alt"></i>
+                        <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
                         <span>Heredia, Costa Rica</span>
                     </div>
                     <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
                         <span>aaronsalazar157@gmail.com</span>
                     </div>
                 </div>
                 <div class="contact-links">
                     <a href="mailto:aaronsalazar157@gmail.com" class="contact-link">
-                        <i class="fas fa-envelope"></i>
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
                         <span>Email</span>
                     </a>
-                    <a href="https://linkedin.com/in/aaronsalazarmora" class="contact-link" target="_blank">
-                        <i class="fab fa-linkedin"></i>
+                    <a href="https://www.linkedin.com/in/aaronsalazarmora/" class="contact-link" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-linkedin" aria-hidden="true"></i>
                         <span>LinkedIn</span>
                     </a>
-                    <a href="https://github.com/CovertSpecOps" class="contact-link" target="_blank">
-                        <i class="fab fa-github"></i>
+                    <a href="https://github.com/CovertSpecOps" class="contact-link" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-github" aria-hidden="true"></i>
                         <span>GitHub</span>
                     </a>
                 </div>
             </div>
         </div>
     </section>
+
+    </main>
 
     <!-- Footer -->
     <footer class="footer" role="contentinfo">
@@ -520,18 +541,18 @@
                     <a href="mailto:aaronsalazar157@gmail.com" aria-label="Email Aaron Salazar">
                         <i class="fas fa-envelope" aria-hidden="true"></i>
                     </a>
-                    <a href="https://linkedin.com/in/aaronsalazarmora" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
+                    <a href="https://www.linkedin.com/in/aaronsalazarmora/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
                         <i class="fab fa-linkedin" aria-hidden="true"></i>
                     </a>
                     <a href="https://github.com/CovertSpecOps" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">
                         <i class="fab fa-github" aria-hidden="true"></i>
                     </a>
                 </div>
-                <p class="footer-copyright">&copy; 2025 Aaron Salazar. All rights reserved.</p>
+                <p class="footer-copyright">&copy; 2026 Aaron Salazar. All rights reserved.</p>
             </div>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
 </body>
 </html>
